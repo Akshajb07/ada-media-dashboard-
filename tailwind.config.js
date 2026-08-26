@@ -22,7 +22,7 @@ export default {
         mono: ["'JetBrains Mono'", "monospace"],
       },
       keyframes: {
-        pulse-rec: {
+        "pulse-rec": {
           "0%, 100%": { opacity: 1 },
           "50%": { opacity: 0.35 },
         },
