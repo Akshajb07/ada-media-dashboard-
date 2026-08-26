@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #14161a;
+  color: #ecead4;
+}
+
+/* Signature element: a row of film-strip sprocket holes.
+   Ties the whole dashboard back to "media production" without
+   leaning on a stock icon set. Used as a divider under the header
+   and along the top edge of each campaign card. */
+.sprocket-strip {
+  height: 10px;
+  background-image: radial-gradient(
+    circle,
+    #2b2f38 2.5px,
+    transparent 2.6px
+  );
+  background-size: 16px 10px;
+  background-repeat: repeat-x;
+  background-position: 8px center;
+}
+
+/* Thin scrollbar so the dashboard feels like an editing-suite panel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1b1e24;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2f38;
+  border-radius: 4px;
+}
